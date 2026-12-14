@@ -50,7 +50,6 @@ six==1.17.0
 SQLAlchemy==2.0.44
 sympy==1.14.0
 tokenizers==0.19.1
-torch==2.0.0+cu118
 torchaudio==2.0.1+cu118
 torchvision==0.15.1+cu118
 tqdm==4.67.1
